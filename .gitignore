@@ -1,0 +1,9 @@
+.DS_Store
+*/.DS_Store
+
+# Listening files (not submitted)
+Lecture06_Digital_Filter_Design/audio/
+
+# Lab 11: local Python environment and generated image copies (recreated by the notebook)
+.venv/
+Lecture12_Deep Learning for Image Processing/Lab11/data/
