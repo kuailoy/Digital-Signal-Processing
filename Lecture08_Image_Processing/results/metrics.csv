@@ -1,0 +1,5 @@
+Image,PSNR_dB,SSIM,Outliers_pct,GradientRatio
+Degraded,18.09,0.3696,12.97,2.23
+Median 3×3,25.37,0.6232,0.65,1.247
+Gaussian σ=1.5,25.75,0.6921,0.31,0.863
+Median 3×3 + Gaussian σ=1,26.37,0.7052,0.25,0.943
